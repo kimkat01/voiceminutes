@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VoiceMinutes v2.20｜音声記録・要点整理</title>
+<title>VoiceMinutes v2.22｜音声記録・要点整理</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 
@@ -231,11 +231,11 @@
   .interim-bar:empty { display: none; }
 
   /* ── ファイルドロップゾーン ── */
-  .file-drop-zone { border: 2px dashed var(--border2); border-radius: 0 0 var(--radius-sm) var(--radius-sm); padding: 12px 16px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; background: var(--surface2); transition: all 0.2s; }
+  .file-drop-zone { border: 4px dashed var(--border2); border-radius: 0 0 var(--radius-sm) var(--radius-sm); padding: 12px 16px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; background: var(--surface2); transition: all 0.2s; }
   .file-drop-zone.drag-over { border-color: var(--accent); background: rgba(43,110,226,0.06); box-shadow: 0 0 0 3px rgba(43,110,226,0.10); }
   .file-drop-zone.processing { border-color: var(--teal); background: rgba(46,184,200,0.06); }
   .file-drop-icon { font-size: 18px; flex-shrink: 0; }
-  .file-drop-text { font-size: 12px; color: var(--text2); }
+  .file-drop-text { font-size: 16px; font-weight: 700; color: var(--text); }
   .file-drop-hint { font-size: 10px; color: var(--text3); flex-basis: 100%; padding-left: 28px; line-height: 1.5; }
   .file-label { cursor: pointer !important; background: var(--accent) !important; color: #fff !important; border-color: var(--accent) !important; padding: 5px 14px; border-radius: 20px !important; font-weight: 600 !important; }
   .file-label:hover { filter: brightness(1.1); }
@@ -20661,9 +20661,9 @@ var __async = (__this, __arguments, generator) => {
       <div class="empty-state"><div class="empty-icon">✨</div><div class="empty-text">文字起こし後に<br>「AI要点整理」を実行すると<br>決定事項・TODOが<br>自動でまとまります</div></div>
     </div>
     <div class="ai-run-area">
-      <button class="btn-save-record" id="btnSaveRecord" onclick="openSaveModal()">💾 この記録を保存</button>
       <button class="btn-ai" id="btnAI" onclick="runAI()">✨ AI要点整理を実行</button>
       <div class="ai-hint" id="aiHint">文字起こしが完了してから実行してください</div>
+      <button class="btn-save-record" id="btnSaveRecord" onclick="openSaveModal()">💾 この記録を保存</button>
       <div class="export-row">
         <span class="export-label">📤 エクスポート</span>
         <button class="btn-export" onclick="exportTxt()">TXT</button>
